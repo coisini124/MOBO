@@ -1,0 +1,6 @@
+__pycache__/
+*.py[cod]
+.vscode/
+comparison_*_smoke_*.csv
+comparison_15_runs.csv
+comparison_15_traces.csv
